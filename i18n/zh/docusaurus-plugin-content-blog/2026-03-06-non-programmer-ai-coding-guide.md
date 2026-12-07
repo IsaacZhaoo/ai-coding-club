@@ -205,6 +205,8 @@ Error: Cannot read property 'name' of undefined
 
 AI会推荐 GitHub Pages、Netlify 或 Vercel。都免费，都只需要几分钟。
 
+[部署你的项目：上线](/zh/docs/course/building-projects/deployment/)
+
 **总用时：约2小时。总花费：¥0。**
 
 ## 常见顾虑（以及为什么不必太担心）

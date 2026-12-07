@@ -191,6 +191,8 @@ You now have a working app. To share it:
 
 AI will suggest GitHub Pages, Netlify, or Vercel. All free. All take under 5 minutes.
 
+[Deploying Your Project: Going Live](/docs/course/building-projects/deployment/)
+
 **Total time: ~2 hours. Total cost: $0.**
 
 ## Common Fears (And Why They're Overblown)
