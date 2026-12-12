@@ -1128,5 +1128,134 @@
   },
   "homepage.practice.link": {
     "message": "浏览 AI 落地回应 →"
+  },
+  "topics.index.title": {
+    "message": "学习主题"
+  },
+  "topics.index.description": {
+    "message": "了解 AI 编程入门方法，跟着练习做一个记账工具，或挑选适合当前代码的重构提示词。"
+  },
+  "topics.index.hero.title": {
+    "message": "学习主题"
+  },
+  "topics.index.hero.subtitle": {
+    "message": "从入门指南开始，动手做第一个项目，或改进已有的代码。"
+  },
+  "topics.index.aiCodingBeginner.title": {
+    "message": "AI 编程入门"
+  },
+  "topics.index.aiCodingBeginner.desc": {
+    "message": "第一次用 AI 写代码？看看从哪里开始，接下来可以学什么。"
+  },
+  "topics.index.aiCodingBeginner.action": {
+    "message": "阅读入门指南"
+  },
+  "topics.index.expenseTracker.title": {
+    "message": "做一个记账工具"
+  },
+  "topics.index.expenseTracker.desc": {
+    "message": "用一个 HTML 文件做出记账工具，录入三笔支出，核对总额和分类小计。"
+  },
+  "topics.index.expenseTracker.action": {
+    "message": "开始记账练习"
+  },
+  "topics.index.refactoring.title": {
+    "message": "重构代码的提示词"
+  },
+  "topics.index.refactoring.desc": {
+    "message": "抽取函数、改名或简化模块时，选一个合适的提示词，再检查代码的行为是否保持不变。"
+  },
+  "topics.index.refactoring.action": {
+    "message": "查看重构提示词"
+  },
+  "topics.index.cta.title": {
+    "message": "还没想好从哪里开始？"
+  },
+  "topics.index.cta.desc": {
+    "message": "查看 AI 编程路线图，按自己的进度逐步学习。"
+  },
+  "topics.index.cta.button": {
+    "message": "查看路线图"
+  },
+  "topics.aiCodingBeginner.title": {
+    "message": "AI 编程入门指南"
+  },
+  "topics.aiCodingBeginner.description": {
+    "message": "第一次用 AI 写代码，从说清需求到读懂生成的代码，按步骤完成一个小项目。"
+  },
+  "topics.aiCodingBeginner.hero.title": {
+    "message": "AI 编程入门指南"
+  },
+  "topics.aiCodingBeginner.hero.subtitle": {
+    "message": "没有编程经验也能开始。先告诉 AI 你想做什么，再一步步看懂它写的代码。"
+  },
+  "topics.aiCodingBeginner.painPoints.title": {
+    "message": "刚开始学编程，容易卡在哪里？"
+  },
+  "topics.aiCodingBeginner.painPoints.1.title": {
+    "message": "要学的东西太多"
+  },
+  "topics.aiCodingBeginner.painPoints.1.desc": {
+    "message": "很多教程一上来就讲语法、逻辑和工具，很难一下子全记住。"
+  },
+  "topics.aiCodingBeginner.painPoints.2.title": {
+    "message": "不知道从哪儿开始"
+  },
+  "topics.aiCodingBeginner.painPoints.2.desc": {
+    "message": "编程语言和框架那么多，光是选一个起点就要花不少时间。"
+  },
+  "topics.aiCodingBeginner.painPoints.3.title": {
+    "message": "一报错就卡住"
+  },
+  "topics.aiCodingBeginner.painPoints.3.desc": {
+    "message": "还没看到程序跑起来，自己先花了很长时间排查错误，难免灰心。"
+  },
+  "topics.aiCodingBeginner.learningPath.title": {
+    "message": "先学这两步"
+  },
+  "topics.aiCodingBeginner.learningPath.stage0Title": {
+    "message": "第 0 阶段　用对话写代码"
+  },
+  "topics.aiCodingBeginner.learningPath.stage0": {
+    "message": "描述你想做的东西，让 AI 先写出一个版本。"
+  },
+  "topics.aiCodingBeginner.learningPath.startButton": {
+    "message": "从这里开始"
+  },
+  "topics.aiCodingBeginner.learningPath.stage1Title": {
+    "message": "第 1 阶段　检验 AI 的输出"
+  },
+  "topics.aiCodingBeginner.learningPath.stage1": {
+    "message": "试着读懂 AI 生成的代码，在一个实际项目中验证它能做什么。"
+  },
+  "topics.aiCodingBeginner.learningPath.learnMore": {
+    "message": "了解如何验证"
+  },
+  "topics.aiCodingBeginner.tools.title": {
+    "message": "可以试试这些工具"
+  },
+  "topics.aiCodingBeginner.tools.chatgpt": {
+    "message": "适合用来解释概念、生成代码片段。"
+  },
+  "topics.aiCodingBeginner.tools.claude": {
+    "message": "处理较长的项目时，可以请它详细解释代码。"
+  },
+  "topics.aiCodingBeginner.tools.cursor": {
+    "message": "带有 AI 辅助功能的代码编辑器，适合边写边练。"
+  },
+  "topics.aiCodingBeginner.tools.viewAll": {
+    "message": "查看在线工具"
+  },
+  "topics.aiCodingBeginner.cta.title": {
+    "message": "想动手试一试？"
+  },
+  "topics.aiCodingBeginner.cta.desc": {
+    "message": "用 30 秒看看如何把一段 CSV 数据转换成 Markdown 表格。"
+  },
+  "topics.aiCodingBeginner.cta.demo": {
+    "message": "试试 30 秒演示"
+  },
+  "topics.aiCodingBeginner.cta.roadmap": {
+    "message": "查看完整路线图"
   }
 }

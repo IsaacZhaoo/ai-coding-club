@@ -27,13 +27,13 @@
     "message": "AI 编程入门",
     "description": "Navbar item with label AI Coding Beginner"
   },
-  "item.label.AI Writing Guide": {
-    "message": "AI 写作指南",
-    "description": "Navbar item with label AI Writing Guide"
+  "item.label.Build an Expense Tracker": {
+    "message": "做一个记账工具",
+    "description": "Navbar item with label Build an Expense Tracker"
   },
-  "item.label.AI PPT Generation": {
-    "message": "AI PPT 生成",
-    "description": "Navbar item with label AI PPT Generation"
+  "item.label.Refactoring Prompts": {
+    "message": "重构代码的提示词",
+    "description": "Navbar item with label Refactoring Prompts"
   },
   "item.label.Roadmap": {
     "message": "AI 编程路线图",

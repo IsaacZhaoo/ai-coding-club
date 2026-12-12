@@ -31,13 +31,13 @@
     "message": "AI 编程入门",
     "description": "The label of footer link with label=AI Coding Beginner"
   },
-  "link.item.label.AI Writing Guide": {
-    "message": "AI 写作指南",
-    "description": "The label of footer link with label=AI Writing Guide"
+  "link.item.label.Build an Expense Tracker": {
+    "message": "做一个记账工具",
+    "description": "The label of footer link with label=Build an Expense Tracker"
   },
-  "link.item.label.AI PPT Generation": {
-    "message": "AI PPT 生成",
-    "description": "The label of footer link with label=AI PPT Generation"
+  "link.item.label.Refactoring Prompts": {
+    "message": "重构代码的提示词",
+    "description": "The label of footer link with label=Refactoring Prompts"
   },
   "link.item.label.AI Coding Roadmap": {
     "message": "AI 编程路线图",
