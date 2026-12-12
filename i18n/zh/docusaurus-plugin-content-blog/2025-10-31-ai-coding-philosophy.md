@@ -293,6 +293,6 @@ AI 不会让程序员过时。它在提高"程序员"意味着什么的标准。
 
 ---
 
-**你的看法是什么？** 你对 AI 的影响是乐观还是担忧？[加入讨论 →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+**你的看法是什么？** 你对 AI 的影响是乐观还是担忧？[加入讨论 →](https://github.com/IsaacZhaoo/ai-coding-club/discussions)
 
 **看到我们弄错的地方了吗？** [提交 issue](https://github.com/IsaacZhaoo/aicodingclub/issues) - 我们会阅读每一个。

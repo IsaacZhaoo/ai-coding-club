@@ -235,7 +235,7 @@ AI 辅助编程的第一技能不是 Python 或 JavaScript——是**问正确�
 - AI 在你的水平上解释
 - 你可以问 20 次"为什么"而不会被评判
 
-**然后告诉我们：** 什么让你顿悟了？[在讨论区分享 →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+**然后告诉我们：** 什么让你顿悟了？[在讨论区分享 →](https://github.com/IsaacZhaoo/ai-coding-club/discussions)
 
 ## 接下来会有什么
 
@@ -269,4 +269,4 @@ AI 辅助编程的第一技能不是 Python 或 JavaScript——是**问正确�
 [GitHub Issues](https://github.com/IsaacZhaoo/aicodingclub/issues) - 我会阅读每一个。
 
 **用 AI 构建了什么？**
-[展示给我们](https://github.com/IsaacZhaoo/aicodingclub/discussions) - 我们想展示它！
+[展示给我们](https://github.com/IsaacZhaoo/ai-coding-club/discussions/categories/show-and-tell) - 我们想展示它！

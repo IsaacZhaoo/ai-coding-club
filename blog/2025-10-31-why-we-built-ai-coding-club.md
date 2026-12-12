@@ -235,7 +235,7 @@ build a tip calculator. Start with the simplest version in JavaScript.
 - AI explains at your level
 - You can ask "why" 20 times without judgment
 
-**Then tell us:** What clicked? [Share in Discussions →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+**Then tell us:** What clicked? [Share in Discussions →](https://github.com/IsaacZhaoo/ai-coding-club/discussions)
 
 ## What's Coming Next
 
@@ -269,4 +269,4 @@ You just need to know how to use it.
 [GitHub Issues](https://github.com/IsaacZhaoo/aicodingclub/issues) - We read every one.
 
 **Built something using AI?**
-[Show us](https://github.com/IsaacZhaoo/aicodingclub/discussions) - We want to feature it!
+[Show us](https://github.com/IsaacZhaoo/ai-coding-club/discussions/categories/show-and-tell) - We want to feature it!

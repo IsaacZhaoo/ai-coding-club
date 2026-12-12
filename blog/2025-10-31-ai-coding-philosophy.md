@@ -293,6 +293,6 @@ We're choosing the first path. Join us?
 
 ---
 
-**What's your take?** Are you optimistic or worried about AI's impact? [Join the discussion →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+**What's your take?** Are you optimistic or worried about AI's impact? [Join the discussion →](https://github.com/IsaacZhaoo/ai-coding-club/discussions)
 
 **See something we got wrong?** [Open an issue](https://github.com/IsaacZhaoo/aicodingclub/issues) - We read every one.

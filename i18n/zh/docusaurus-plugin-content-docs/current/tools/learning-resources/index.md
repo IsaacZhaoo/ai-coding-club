@@ -67,7 +67,7 @@ keywords: [AI编程资源, AI学编程, AI编程教程, 用AI学编程, AI编程
 
 | 社区 | 平台 | 推荐理由 |
 |------|------|---------|
-| [AI Coding Club 讨论区](https://github.com/IsaacZhaoo/aiCodingClub/discussions) | GitHub | 我们的社区 — 分享提示词、提问、展示项目。中英双语。 |
+| [AI Coding Club 讨论区](https://github.com/IsaacZhaoo/ai-coding-club/discussions) | GitHub | 我们的社区 — 分享提示词、提问、展示项目。中英双语。 |
 | [r/ChatGPTCoding](https://reddit.com/r/ChatGPTCoding) | Reddit | 活跃的 AI 编程社区，分享技巧、提示词和项目展示。 |
 | [r/cursor](https://reddit.com/r/cursor) | Reddit | Cursor 专属社区，分享技巧、.cursorrules 和问题排查。 |
 | [Hacker News](https://news.ycombinator.com) | Web | 开发者讨论最新技术的地方。搜索 "AI coding" 找到最深度的讨论。 |
@@ -106,7 +106,7 @@ keywords: [AI编程资源, AI学编程, AI编程教程, 用AI学编程, AI编程
 1. **零基础？** 从我们的[课程](/docs/course)开始 — 专为你设计
 2. **会一些编程？** 直接看 [AI 工具对比](/docs/tools/ai-tools-comparison)，选你的第一个 AI 工具
 3. **想深入学习？** 阅读我们的[提示词工程指南](/docs/tools/prompt-engineering)写出更好的提示词
-4. **寻找灵感？** 浏览上面的视频教程或加入我们的[社区](https://github.com/IsaacZhaoo/aiCodingClub/discussions)
+4. **寻找灵感？** 浏览上面的视频教程或加入我们的[社区](https://github.com/IsaacZhaoo/ai-coding-club/discussions)
 
 ---
 
@@ -134,4 +134,4 @@ Python 和 JavaScript 是最受欢迎的选择。Python 更适合数据处理、
 
 ---
 
-*有资源推荐？[来讨论区告诉我们](https://github.com/IsaacZhaoo/aiCodingClub/discussions)。*
+*有资源推荐？[来讨论区告诉我们](https://github.com/IsaacZhaoo/ai-coding-club/discussions/categories/ideas)。*

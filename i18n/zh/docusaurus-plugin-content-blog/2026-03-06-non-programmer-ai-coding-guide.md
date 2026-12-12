@@ -286,4 +286,4 @@ AI会推荐 GitHub Pages、Netlify 或 Vercel。都免费，都只需要几分�
 [31节AI编程课程 →](/docs/course/)
 
 **有问题？**
-[在社区提问 →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+[在社区提问 →](https://github.com/IsaacZhaoo/ai-coding-club/discussions/categories/q-a)

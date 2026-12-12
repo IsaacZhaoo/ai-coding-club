@@ -500,7 +500,7 @@ graph TB
 **接下来做什么？**
 - 🌟 选择一个[专精路径](#可选技能树)来深化专业技能
 - 💼 构建一个作品集项目来展示你的能力
-- 🤝 加入我们的[社区讨论](https://github.com/IsaacZhaoo/aiCodingClub/discussions)与其他学习者交流
+- 🤝 加入我们的[社区讨论](https://github.com/IsaacZhaoo/ai-coding-club/discussions)与其他学习者交流
 - 📚 探索我们的[完整课程](/docs/course/)获取结构化课程内容
 :::
 

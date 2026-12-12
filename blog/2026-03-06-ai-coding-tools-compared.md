@@ -188,4 +188,4 @@ The best AI coding tool is the one that fits how you actually work. Try all thre
 [Start our 31-lesson course →](/docs/course/)
 
 **Already using these tools? Share your setup:**
-[Join the discussion →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+[Join the discussion →](https://github.com/IsaacZhaoo/ai-coding-club/discussions)

@@ -67,7 +67,7 @@ Learning is better together. Ask questions, share projects, get feedback.
 
 | Community | Platform | Why We Recommend It |
 |-----------|----------|-------------------|
-| [AI Coding Club Discussions](https://github.com/IsaacZhaoo/aiCodingClub/discussions) | GitHub | Our community — share prompts, ask questions, show your projects. Bilingual (EN/ZH). |
+| [AI Coding Club Discussions](https://github.com/IsaacZhaoo/ai-coding-club/discussions) | GitHub | Our community — share prompts, ask questions, show your projects. Bilingual (EN/ZH). |
 | [r/ChatGPTCoding](https://reddit.com/r/ChatGPTCoding) | Reddit | Active community sharing AI coding tips, prompts, and project showcases. |
 | [r/cursor](https://reddit.com/r/cursor) | Reddit | Cursor-specific community with tips, .cursorrules sharing, and troubleshooting. |
 | [Hacker News](https://news.ycombinator.com) | Web | Where developers discuss the latest in tech. Search "AI coding" for the most thoughtful discussions. |
@@ -106,7 +106,7 @@ Not sure where to begin? Here's our recommended path:
 1. **Complete beginner?** Start with our [Course](/docs/course) — it's designed specifically for you
 2. **Know some coding?** Jump to [AI Tools Comparison](/docs/tools/ai-tools-comparison) to pick your first AI tool
 3. **Want to go deep?** Read our [Prompt Engineering Guide](/docs/tools/prompt-engineering) to write better prompts
-4. **Looking for inspiration?** Browse the video tutorials above or join our [community](https://github.com/IsaacZhaoo/aiCodingClub/discussions)
+4. **Looking for inspiration?** Browse the video tutorials above or join our [community](https://github.com/IsaacZhaoo/ai-coding-club/discussions)
 
 ---
 
@@ -134,4 +134,4 @@ Python and JavaScript are the most popular choices for AI-assisted coding. Pytho
 
 ---
 
-*Have a resource to suggest? [Open a discussion](https://github.com/IsaacZhaoo/aiCodingClub/discussions) and let us know.*
+*Have a resource to suggest? [Open a discussion](https://github.com/IsaacZhaoo/ai-coding-club/discussions/categories/ideas) and let us know.*

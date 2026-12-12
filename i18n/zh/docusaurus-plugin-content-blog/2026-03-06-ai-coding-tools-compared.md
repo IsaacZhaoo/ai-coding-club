@@ -208,4 +208,4 @@ Cursor 更适合。它是在 VS Code 基础上改造的，界面和操作习惯�
 [开始31节课程 →](/docs/course/)
 
 **已经在用这些工具？分享你的配置：**
-[加入讨论 →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+[加入讨论 →](https://github.com/IsaacZhaoo/ai-coding-club/discussions)

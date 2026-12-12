@@ -272,4 +272,4 @@ Start there.
 [31-lesson AI coding course →](/docs/course/)
 
 **Questions?**
-[Ask in our community →](https://github.com/IsaacZhaoo/aicodingclub/discussions)
+[Ask in our community →](https://github.com/IsaacZhaoo/ai-coding-club/discussions/categories/q-a)
